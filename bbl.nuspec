@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>bbl</id>
+    <version>2.0.0</version>
+    <packageSourceUrl>https://github.com/nehemiaharchives/bbl-chocolatey-package</packageSourceUrl>
+    <owners>nehemiaharchives</owners>
+    <title>bbl</title>
+    <authors>nehemiaharchives</authors>
+    <projectUrl>https://github.com/nehemiaharchives/bbl</projectUrl>
+    <licenseUrl>https://github.com/nehemiaharchives/bbl/blob/main/LICENSE</licenseUrl>
+    <projectSourceUrl>https://github.com/nehemiaharchives/bbl</projectSourceUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description>Read/search Holy Bible in your terminal.</description>
+    <summary>Read/search Holy Bible in your terminal.</summary>
+    <tags>commandlinebible bible cli terminal scripture search</tags>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
